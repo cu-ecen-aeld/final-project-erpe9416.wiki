@@ -55,5 +55,4 @@ Application code will be hosted in a repository at [https://github.com/erpe9416/
 Eric Percin
 
 # Schedule Page
-[https://github.com/users/erpe9416/projects/1/views/1]
->>>>>>> 21b5a212f8cf0bde4cfe34ef7f1114afabc252f2
+Schedule[https://github.com/users/erpe9416/projects/1/views/1]
