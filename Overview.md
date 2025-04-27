@@ -53,9 +53,9 @@ I used the [Raspberry Pi Hardware Hints](https://github.com/cu-ecen-aeld/buildro
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-erpe9416]
+[Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-erpe9416)
 
-Application code will be hosted in a repository at [https://github.com/erpe9416/final-project-assignment-erpe9416]
+[Application code](https://github.com/erpe9416/final-project-assignment-erpe9416)
 
 ## Team project members:
 
