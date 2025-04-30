@@ -2,7 +2,7 @@
 This page provides an overview of Eric's contribution to the Smart Alarm Clock and HUD AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+See https://www.youtube.com/watch?v=K7MBYetdGcA
 
 The video demonstrates:
 
